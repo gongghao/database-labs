@@ -66,7 +66,7 @@ class ReleaseTests(unittest.TestCase):
         from datetime import timedelta
         config=json.loads((ROOT/'config/course.json').read_text())
         self.assertEqual(config['projects'][3]['deadline'],'2026-11-30T00:00:00+08:00')
-        self.assertEqual(config['projects'][4]['release_at'],'2026-11-30T00:00:00+08:00')
+        self.assertEqual(config['projects'][4]['release_at'],'2026-11-28T00:00:00+08:00')
         self.assertIsNone(config['projects'][5]['deadline'])
         for p in config['projects']:
             release=builder.parse_time(p['release_at'])
