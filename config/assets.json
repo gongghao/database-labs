@@ -151,13 +151,13 @@
   },
   {
     "path": "content/projects/project6/materials/project_6.pdf",
-    "bytes": 2338283,
-    "sha256": "3a25b1933865c5bcd35cd079910285afdcd655a4da4952c0462a1d00ced37326"
+    "bytes": 9893436,
+    "sha256": "b666f14db4197f3556eb8c3a8bcb37a2b386e802488d93778a3b11536b355f30"
   },
   {
     "path": "content/projects/project6/materials/project_6.pptx",
-    "bytes": 7236559,
-    "sha256": "37d04ca46c9efb9ef7a5bf3863a4b9aba6110755b8fc5009233fe2747bcbb569"
+    "bytes": 7121671,
+    "sha256": "ba6a5635f659ac05740a14bca5088125b22f6d6ae9d133d8ceda226a35c2f63a"
   },
   {
     "path": "content/classroom/SQL_Query_Practice_Data.zip",
